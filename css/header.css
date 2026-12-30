@@ -1,27 +1,57 @@
+.pular{
+    position: absolute;
+    z-index: 3;
+    top: 0.75rem;
+    left: var(--margem);
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background-color: var(--texto);
+    color: var(--fundo);
+    font-weight: 600;
+}
+.pular:not(:focus){
+    transform: translateY(-200%);
+}
 header{
-    background-color: #222;
-    padding: 25px;
+    position: absolute;
+    z-index: 2;
+    inset: 0 0 auto;
+    padding: 1rem var(--margem) 2.5rem;
+    /* garante a leitura do menu sobre a parede clara da foto */
+    background-image: linear-gradient(rgb(23 17 12 / 0.65) 60%, transparent);
+
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
+    column-gap: 2rem;
 }
-header h1{
-    font-size: 2.8rem;
-    font-weight: 200;
-    cursor: pointer;
+header a{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: none;
+    text-underline-offset: 0.4em;
+}
+header .marca{
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
 }
 header nav{
     display: flex;
-    align-items: center;
+    gap: 1.5rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
 }
-header nav a{
-    margin-right: 1.3em;
-    font-size: 1.5em;
+@media (hover: hover){
+    header a:hover{
+        text-decoration: underline;
+    }
 }
-header h1, a{
-    color: #4d7dd6;
-    transition: 0.2s ease-in-out;
-}
-header h1:hover, a:hover{
-    color: #fff;
+/* no celular a foto ocupa a largura toda, atrás da marca e do menu */
+@media (max-width: 799px){
+    header{
+        background-image: linear-gradient(rgb(23 17 12 / 0.92) 55%, transparent);
+    }
 }

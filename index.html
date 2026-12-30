@@ -4,78 +4,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--CSS-->
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/figure.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <title>João Victor Brandão, desenvolvedor web em João Pessoa</title>
+    <meta name="description" content="Portfólio de João Victor Brandão, desenvolvedor web e estudante de Ciência da Computação em João Pessoa, PB. Projetos com Next.js, TypeScript, Supabase e Python.">
+    <meta name="theme-color" content="#17110c">
     <!--fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;700&display=swap" rel="stylesheet">
-    <!--icons -->
-    <script src="https://kit.fontawesome.com/73085100f8.js" crossorigin="anonymous" defer></script>
-    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap" rel="stylesheet">
+    <!--CSS-->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-    <Header>
-        <h1>Dev.Brandão</h1>
-        <nav class="barra de navegação">
-            <a href="https://github.com/Juaun2002" target="_blank" class="github">
-                <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/joão-victor-b0972b1b0/" target="_blank" class="linkedin">
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
-            <a href="https://wa.me/5583988639653" target="_blank" class="wpp"> <i class="fa-brands fa-whatsapp"></i></a>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header>
+        <a class="marca" href="#conteudo">Dev.Brandão</a>
+        <nav aria-label="Principal">
+            <a href="#projetos">Projetos</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#contato">Contato</a>
         </nav>
-    </Header>
+    </header>
 
-    <main>
-        <section class="main-content">
-            <article class="text">
-                <H2>Sobre Mim</H2>
-                <p>Olá, me chamo João Victor (ou Brandão😁), tenho 21 anos e sou de João pessoa-PB, sou estudante de
-                    Ciencia da computação,
-                    porém estudo o desenvolvimento web desde os 15 anos, focado sempre no uso de |HTML CSS JS e PHP|
-                    estou aqui pra aprender e poder te ajudar a melhorar </p>
-            </article>
-
-            <aside class="techs">
-                <h2>Tecnologias</h2>
-                <div class="cards-container">
-                    <div class="card">
-                        <img src="img/techs/logo-html-5-1024.png" alt="Logohtml">
-                    </div>
-                    <div class="card">
-                        <img src="img/techs/logo-css-3-1024.png" alt="CSS">
-                    </div>
-                    <div class="card">
-                        <img src="img/techs/logo-javascript-icon-1024.png" alt="JS">
-                    </div>
-                    <div class="card">
-                        <img src="img/techs/logo-php-1024.png" alt="PHP">
-                    </div>
+    <main id="conteudo" tabindex="-1">
+        <section class="hero" aria-labelledby="nome">
+            <canvas class="luz" aria-hidden="true"></canvas>
+            <img class="retrato" src="img/joao-victor-1280.webp"
+                srcset="img/joao-victor-720.webp 720w, img/joao-victor-1280.webp 1280w"
+                sizes="(min-width: 800px) 58vw, 100vw" width="1280" height="1229" fetchpriority="high"
+                alt="João Victor olhando para a câmera, com a luz de uma persiana na parede atrás dele">
+            <div class="apresentacao">
+                <h1 id="nome">João Victor Brandão</h1>
+                <p>Desenvolvedor web e estudante de Ciência da Computação em João Pessoa, PB.</p>
+                <div class="acoes">
+                    <a class="botao principal" href="https://wa.me/5583988639653" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+                    <button class="botao" id="persiana" type="button" hidden>Fechar a persiana</button>
                 </div>
-            </aside>
+            </div>
         </section>
 
-        <figure>
-            <img src="img/IMG_20201229_172408343.jpg" alt="Imagem De João Victor">
-            <figcaption>João VIctor Pessoa Brandão</figcaption>
+        <section class="bloco projetos" id="projetos" aria-labelledby="titulo-projetos">
+            <h2 id="titulo-projetos">Projetos</h2>
 
-        </figure>
+            <article>
+                <div class="resumo">
+                    <h3>Do Toque à Visita</h3>
+                    <p>CRM para corretores de imóveis. Mostra os contatos do dia e abre o WhatsApp com a mensagem pronta.</p>
+                    <p class="feito-com">Next.js, TypeScript e Supabase</p>
+                    <p class="links">
+                        <a href="https://dotoqueavisita.vercel.app" target="_blank" rel="noopener" aria-label="Ver no ar: Do Toque à Visita">Ver no ar</a>
+                        <a href="https://github.com/Juaun2002/DTVcrm" target="_blank" rel="noopener" aria-label="Ver código: Do Toque à Visita">Ver código</a>
+                    </p>
+                </div>
+                <div class="quadro telas">
+                    <img src="img/projetos/dtv-hoje-560.webp" width="560" height="1120" loading="lazy" alt="Tela Hoje, com quatro contatos para fazer e o botão Enviar WhatsApp">
+                    <img src="img/projetos/dtv-lead-560.webp" width="560" height="1120" loading="lazy" alt="Ficha de um lead de exemplo, com status e os próximos contatos">
+                    <img src="img/projetos/dtv-scripts-560.webp" width="560" height="1120" loading="lazy" alt="Tela Scripts, onde o corretor edita o texto de cada mensagem">
+                </div>
+            </article>
+
+            <article>
+                <div class="resumo">
+                    <h3>Thay Fidelis</h3>
+                    <p>Site de consultoria fitness online, com planos, fichas de treino, depoimentos e contato pelo WhatsApp.</p>
+                    <p class="feito-com">HTML, CSS e JavaScript</p>
+                    <p class="links">
+                        <a href="https://thayfidelis.vercel.app" target="_blank" rel="noopener" aria-label="Ver no ar: Thay Fidelis">Ver no ar</a>
+                        <a href="https://github.com/Juaun2002/Thayfidelis" target="_blank" rel="noopener" aria-label="Ver código: Thay Fidelis">Ver código</a>
+                    </p>
+                </div>
+                <div class="quadro">
+                    <img src="img/projetos/thay-fidelis-1600.webp" srcset="img/projetos/thay-fidelis-800.webp 800w, img/projetos/thay-fidelis-1600.webp 1600w"
+                        sizes="(min-width: 800px) 60vw, 90vw" width="1600" height="1000" loading="lazy"
+                        alt="Página inicial do site, com o título Corpo forte, rotina leve e método certo">
+                </div>
+            </article>
+
+            <article>
+                <div class="resumo">
+                    <h3>Jarvis</h3>
+                    <p>Assistente de voz em português que roda no PC. Abre programas, cria lembretes, anota o que você fala e reconhece gestos pela câmera. Em desenvolvimento.</p>
+                    <p class="feito-com">Python, Vosk, OpenCV e Groq</p>
+                    <p class="links">
+                        <a href="https://github.com/Juaun2002/Projeto-Jarvis" target="_blank" rel="noopener" aria-label="Ver código: Jarvis">Ver código</a>
+                    </p>
+                </div>
+                <div class="quadro">
+                    <img src="img/projetos/jarvis-1600.webp" srcset="img/projetos/jarvis-800.webp 800w, img/projetos/jarvis-1600.webp 1600w"
+                        sizes="(min-width: 800px) 60vw, 90vw" width="1600" height="1102" loading="lazy"
+                        alt="Janela do Jarvis, com um anel azul no centro e o texto Status: Ouvindo">
+                </div>
+            </article>
+        </section>
+
+        <section class="bloco" id="sobre" aria-labelledby="titulo-sobre">
+            <h2 id="titulo-sobre">Sobre mim</h2>
+            <div class="texto">
+                <p class="destaque">Estudo desenvolvimento web desde os 15 anos. Hoje faço sites e sistemas com TypeScript, Next.js e Supabase, e uso Python para criar meu próprio assistente de voz.</p>
+                <p>Pode me chamar de Brandão. Estou aqui para aprender e para ajudar você a melhorar o seu projeto.</p>
+            </div>
+        </section>
+
+        <section class="bloco" id="tecnologias" aria-labelledby="titulo-tecnologias">
+            <h2 id="titulo-tecnologias">Tecnologias</h2>
+            <div>
+                <h3>Nos projetos</h3>
+                <dl class="usadas">
+                    <div>
+                        <dt>TypeScript</dt>
+                        <dd>Em todo o código do CRM Do Toque à Visita.</dd>
+                    </div>
+                    <div>
+                        <dt>React e Next.js</dt>
+                        <dd>Nas telas e rotas do mesmo CRM.</dd>
+                    </div>
+                    <div>
+                        <dt>Supabase</dt>
+                        <dd>No login e no banco de dados dele.</dd>
+                    </div>
+                    <div>
+                        <dt>Python</dt>
+                        <dd>Na voz, nos gestos e na IA do Jarvis.</dd>
+                    </div>
+                </dl>
+                <h3>A base</h3>
+                <ul class="techs">
+                    <li>
+                        <img src="img/techs/logo-html-5-1024.png" alt="" width="56" height="56" loading="lazy">
+                        <h4>HTML</h4>
+                        <p>Dá a estrutura desta página: títulos, textos e links.</p>
+                    </li>
+                    <li>
+                        <img src="img/techs/logo-css-3-1024.png" alt="" width="56" height="56" loading="lazy">
+                        <h4>CSS</h4>
+                        <div>
+                            <p>Cuida das cores, dos espaços e do layout. Desligue para ver o que sobra.</p>
+                            <button class="botao" id="alternar-css" type="button" hidden>Desligar o CSS</button>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="img/techs/logo-javascript-icon-1024.png" alt="" width="56" height="56" loading="lazy">
+                        <h4>JavaScript</h4>
+                        <p>Desenha a luz do topo e abre e fecha a persiana.</p>
+                    </li>
+                    <li>
+                        <img src="img/techs/logo-php-1024.png" alt="" width="56" height="56" loading="lazy">
+                        <h4>PHP</h4>
+                        <p>Uso no servidor. Esta página não precisa dele.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="bloco contato" id="contato" aria-labelledby="titulo-contato">
+            <h2 id="titulo-contato">Contato</h2>
+            <ul>
+                <li><a href="https://wa.me/5583988639653" target="_blank" rel="noopener">WhatsApp</a></li>
+                <li><a href="https://github.com/Juaun2002" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/jo%C3%A3o-victor-b0972b1b0/" target="_blank" rel="noopener">LinkedIn</a></li>
+            </ul>
+        </section>
     </main>
+
     <footer>
-        <span>
-            &copy; João Victor Pessoa Brandão, 2024 - todos os direitos reservados
-        </span>
+        <p>&copy; João Victor Pessoa Brandão</p>
     </footer>
-
-
 </body>
 
 </html>
